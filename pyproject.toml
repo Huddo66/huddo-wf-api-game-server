@@ -1,0 +1,16 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "Wordfeud API (WFAPI) Game Server"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "httpx",
+    "numpy>=2.4.6",
+    "pytest",
+    "uvicorn",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
